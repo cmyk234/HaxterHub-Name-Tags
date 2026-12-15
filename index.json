@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T14:30:19+00:00",
+  "updated_at": "2026-12-15T04:37:45+00:00",
   "users": {
     "1020060059063063061067068066059066064": {
       "discord_owner_hash": "afa15b0401d05f2e0868c71cada94af8ef759b0b9c8530bdc2d84b0712f57b48",
@@ -467,6 +467,14 @@
       "record_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/bb9e76c8d228c67d1c6da1a3f0f5229b4e07eed8/nametags/1020068063066063067066064060068061.json",
       "updated_at": "2026-11-13T00:00:54+00:00",
       "username": "Alt_8334"
+    },
+    "1020068068059064060065061065062": {
+      "discord_owner_hash": "cea93a612b3c21b8cf4bc9c3cd57b06de53d95e5037eeb792c6ffc7c777983aa",
+      "display_name": "Noodlez",
+      "entitlement": "permanent",
+      "record_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/02efdf718973193b4a35da798fcf1bec80fd7821/nametags/1020068068059064060065061065062.json",
+      "updated_at": "2026-12-15T04:37:44+00:00",
+      "username": "ApollozDemise"
     }
   }
 }
