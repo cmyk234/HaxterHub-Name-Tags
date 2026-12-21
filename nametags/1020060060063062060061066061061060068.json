@@ -1,0 +1,36 @@
+{
+  "audio": {
+    "bytes": 6512784,
+    "enabled": true,
+    "extension": "mp3",
+    "kind": "audio",
+    "looped": false,
+    "mime": "audio/mpeg",
+    "raw_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/fd81d47700352b0f54f39992493b42a37bbc9894/assets/1020060060063062060061066061061060068/audio.mp3"
+  },
+  "background": {
+    "bytes": 70357,
+    "extension": "jpg",
+    "height": 540,
+    "kind": "image",
+    "mime": "image/jpeg",
+    "raw_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/eedde697f5b01649b2f8b6148003347dac0cdd7b/assets/1020060060063062060061066061061060068/background.jpg",
+    "width": 960
+  },
+  "discord_owner_hash": "afa15b0401d05f2e0868c71cada94af8ef759b0b9c8530bdc2d84b0712f57b48",
+  "encoded_roblox_user_id": "1020060060063062060061066061061060068",
+  "entitlement": "permanent",
+  "profile": {
+    "bytes": 40655,
+    "extension": "png",
+    "height": 256,
+    "kind": "image",
+    "mime": "image/png",
+    "raw_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/a051972d0e6bf0ffe8857f13f38cc9d9abc852ac/assets/1020060060063062060061066061061060068/profile.png",
+    "width": 256
+  },
+  "schema_version": 3,
+  "tag": "H-STAFF",
+  "tag_color": "#FFD45C",
+  "updated_at": "2026-12-21T09:44:49+00:00"
+}
