@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T09:44:57+00:00",
+  "updated_at": "2026-12-21T09:48:48+00:00",
   "users": {
     "1020060059063063061067068066059066064": {
       "discord_owner_hash": "afa15b0401d05f2e0868c71cada94af8ef759b0b9c8530bdc2d84b0712f57b48",
@@ -118,8 +118,8 @@
       "discord_owner_hash": "afa15b0401d05f2e0868c71cada94af8ef759b0b9c8530bdc2d84b0712f57b48",
       "display_name": "Xeroo",
       "entitlement": "permanent",
-      "record_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/09b6c808f21bd10108cc4ce25f92ba62109d8ce7/nametags/1020060060063062060061066061061060068.json",
-      "updated_at": "2026-12-21T09:44:49+00:00",
+      "record_url": "https://raw.githubusercontent.com/cmyk234/HaxterHub-Name-Tags/37c2d7f16eddd90031f1c4af433e20db7a2236b1/nametags/1020060060063062060061066061061060068.json",
+      "updated_at": "2026-12-21T09:48:45+00:00",
       "username": "JARVI_S100"
     },
     "1020060060063065063064068064060063067": {
